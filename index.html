@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PlainKube dashboard</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-depth="1">
+<header id="top">
+  <a href="#apps" id="brand">PlainKube</a>
+  <nav aria-label="Main"><a href="#apps">My apps</a><a href="#deploy">Put an app online</a><a href="#practice">Practice repairs</a><a href="#commands">Commands</a><a href="#study">Test kit</a></nav>
+  <label id="spacebox">Space <select id="space"><option value="practice">practice</option><option value="live">live (view only)</option></select></label>
+</header>
+<div id="bar">
+  <span id="depthlabel">Show me</span>
+  <div id="depth" role="group" aria-labelledby="depthlabel"><button data-depth="1">Plain words</button><button data-depth="2">with Kubernetes terms</button><button data-depth="3">and commands</button></div>
+</div>
+<p id="net" role="status" hidden></p>
+<main id="main" tabindex="-1"></main>
+<dialog id="dlg" aria-labelledby="dlgt"></dialog>
+<p id="live" class="sr" aria-live="polite"></p>
+<footer>Clickable prototype for Problem 37, Kubernetes Dashboard for Beginners. Mukrameen, 1EP24CS091. The cluster is simulated in this browser: no real servers are used.</footer>
+<script src="js/cluster.js"></script>
+<script src="js/words.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
